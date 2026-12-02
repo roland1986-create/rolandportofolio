@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">Portofolio Siswa - PPLG X RPL 2</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">Portofolio<span>PPLG</span></a>
+            
+            <div class="nav-right">
+                <nav id="navMenu">
+                    <ul>
+                        <li><a href="#hero" data-i18n="nav_home">Beranda</a></li>
+                        <li><a href="#tentang" data-i18n="nav_about">Tentang Saya</a></li>
+                        <li><a href="#keahlian" data-i18n="nav_skills">Keahlian</a></li>
+                        <li><a href="#sertifikat" data-i18n="nav_certs">Sertifikat</a></li>
+                        <li><a href="#kontak" data-i18n="nav_contact">Kontak</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Switcher Bahasa -->
+                <div class="lang-switcher" aria-label="Pilih Bahasa">
+                    <button type="button" class="lang-btn active" data-lang="id">ID</button>
+                    <span>|</span>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <!-- Tombol Mode Gelap / Terang -->
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti Mode Gelap/Terang" title="Ganti Tema">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Hero -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="badge" data-i18n="hero_badge">PPLG Siswa Kelas X</span>
+                    <h1><span data-i18n="hero_greeting">Halo, Saya</span> <span>Daniel Rolando Beresaby</span></h1>
+                    <p data-i18n="hero_desc">Junior Web Developer & Pengembang Perangkat Lunak yang berfokus pada pengembangan antarmuka web modern, bersih, dan responsif.</p>
+                    <div class="hero-buttons">
+                        <a href="#kontak" class="btn btn-primary" data-i18n="hero_btn_contact">Hubungi Saya</a>
+                        <a href="https://www.linkedin.com/in/niel-nell-b93302441" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fab fa-linkedin"></i> <span data-i18n="hero_btn_linkedin">Profil LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tentang Saya -->
+        <section id="tentang" class="section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="about_title">Tentang Saya</h2>
+                <div class="about-card">
+                    <p data-i18n="about_desc">Saya adalah siswa Konsentrasi Keahlian Rekayasa Perangkat Lunak (PPLG) di SMK Krian 1 Sidoarjo. Memiliki minat tinggi dalam pemrograman front-end, perancangan antarmuka pengguna (UI/UX), serta eksplorasi teknologi web terbaru.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Keahlian -->
+        <        <!-- Section Keahlian & Proyek Digabung -->
+        <section id="keahlian" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title" data-i18n="skills_title">Keahlian & Teknologi</h2>
+                
+                <!-- Kartu Keahlian -->
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <h3 data-i18n="skill_1_title">HTML5 Semantik</h3>
+                        <p data-i18n="skill_1_desc">Struktur halaman web yang rapi dan sesuai standar W3C.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt skill-icon"></i>
+                        <h3 data-i18n="skill_2_title">CSS3 & Responsif</h3>
+                        <p data-i18n="skill_2_desc">Layouting menggunakan Flexbox/Grid serta desain ramah seluler.</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js-square skill-icon"></i>
+                        <h3 data-i18n="skill_3_title">JavaScript Dasar</h3>
+                        <p data-i18n="skill_3_desc">Manipulasi DOM, validasi form, dan interaktivitas antarmuka.</p>
+                    </div>
+                </div>
+
+                <!-- Sub Judul Proyek Pilihan -->
+                <h3 class="section-title" style="margin-top: 50px; font-size: 1.5rem;" data-i18n="projects_title">Proyek Pilihan</h3>
+                
+                <!-- Kartu Proyek -->
+                <div class="project-grid">
+                    <!-- Proyek 1 -->
+                    <div class="project-card">
+                        <img src="proyekHTML.jpg" alt="Landing Page Sekolah" class="project-img">
+                        <div class="project-body">
+                            <h3>Introduction HTML</h3>
+                            <p>Membuat halaman web responsif menggunakan HTML dan CSS semantik untuk profil sekolah.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Acode</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Demo</a>
+                                <a href="#" target="_blank" class="btn btn-secondary btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 2 -->
+                    <div class="project-card">
+                        <img src="proyek.kalkulator.jpg" alt="Kalkulator Sederhana" class="project-img">
+                        <div class="project-body">
+                            <h3>Kalkulator Sederhana</h3>
+                            <p>Aplikasi kalkulator interaktif berbasis web menggunakan manipulasi DOM JavaScript.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Google Colab</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Demo</a>
+                                <a href="#" target="_blank" class="btn btn-secondary btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyek 3 -->
+                    <div class="project-card">
+                        <img src="pt.jpg" alt="Aplikasi Smart Vanding Machine" class="project-img">
+                        <div class="project-body">
+                            <h3>Aplikasi Smart Vanding Machine</h3>
+                            <p>Aplikasi pembelian sederhana smart vanding machine</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Google Colab</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Demo</a>
+                                <a href="#" target="_blank" class="btn btn-secondary btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section Sertifikat Online & LinkedIn -->
+        <section id="sertifikat" class="section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="certs_title">Sertifikat & Lisensi Online</h2>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                      <div class="cert-card">
+    <img src="sertif_HTML_certificate.jpg" alt="Sertifikat Web Development Dasar" class="cert-img">
+    <div class="cert-body">
+        <h3 data-i18n="cert_1_title">Sertifikat Web Development Dasar</h3>
+        <p class="issuer"><span data-i18n="cert_issuer">Penerbit:</span> Dicoding</p>
+        <span class="cert-date"><span data-i18n="cert_date">Diterbitkan:</span> 2026</span>
+        <br>
+        <a href="https://www.dicoding.com/certificates/XXXXXXXX" target="_blank" rel="noopener noreferrer" class="cert-link">
+            <span data-i18n="cert_link">Lihat Keabsahan Sertifikat</span> <i class="fas fa-external-link-alt"></i>
+        </a>
+    </div>
+</div>
+
+                        <div class="cert-body">
+                            <h3 data-i18n="cert_1_title">Sertifikat Introduction To HTML/h3>
+                            <p class="issuer"><span data-i18n="cert_issuer">Penerbit:</span> Dicoding / SoloLearn</p>
+                            <span class="cert-date"><span data-i18n="cert_date">Diterbitkan:</span> 2026</span>
+                            <br>
+                            <a href="#" target="_blank" class="cert-link">
+                                <span data-i18n="cert_link">Lihat Keabsahan Sertifikat</span> <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                      <div class="cert-card">
+    <img src="sertif.CSS_certificate.jpg" alt="Sertifikat Web Development Dasar" class="cert-img">
+    <div class="cert-body">
+        <h3 data-i18n="cert_1_title">Sertifikat Introduction To HTML</h3>
+        <p class="issuer"><span data-i18n="cert_issuer">Penerbit:</span> Dicoding</p>
+        <span class="cert-date"><span data-i18n="cert_date">Diterbitkan:</span> 2026</span>
+        <br>
+        <a href="https://www.dicoding.com/certificates/XXXXXXXX" target="_blank" rel="noopener noreferrer" class="cert-link">
+            <span data-i18n="cert_link">Lihat Keabsahan Sertifikat</span> <i class="fas fa-external-link-alt"></i>
+        </a>
+    </div>
+</div>
+
+                        <div class="cert-body">
+                            <h3 data-i18n="cert_2_title">Sertifikat Dasar Pemrograman JavaScript</h3>
+                            <p class="issuer"><span data-i18n="cert_issuer">Penerbit:</span> FreeCodeCamp / Coursera</p>
+                            <span class="cert-date"><span data-i18n="cert_date">Diterbitkan:</span> 2026</span>
+                            <br>
+                            <a href="#" target="_blank" class="cert-link">
+                                <span data-i18n="cert_link">Lihat Keabsahan Sertifikat</span> <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Kontak & Form Validasi -->
+        <section id="kontak" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title" data-i18n="contact_title">Hubungi Saya</h2>
+                <div class="contact-wrapper">
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="nama" data-i18n="form_name_label">Nama Lengkap</label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" data-i18n-placeholder="form_name_ph" required>
+                            <span class="error-message" id="errorNama"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form_email_label">Alamat Email</label>
+                            <input type="email" id="email" name="email" placeholder="contoh@domain.com" data-i18n-placeholder="form_email_ph" required>
+                            <span class="error-message" id="errorEmail"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan" data-i18n="form_msg_label">Pesan</label>
+                            <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pesan Anda..." data-i18n-placeholder="form_msg_ph" required></textarea>
+                            <span class="error-message" id="errorPesan"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" data-i18n="form_submit">Kirim Pesan</button>
+                        <div id="formSuccess" class="success-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p data-i18n="footer_copy">&copy; 2026 Portofolio PPLG X - SMK Krian 1 Sidoarjo. Hak Cipta Dilindungi.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/niel-nell-b93302441?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="[tautan dihapus]" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/rollandbrsaby_?fqnt=eTJ5Mjh3Z2QxeXJ3" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@niel2nd_" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
