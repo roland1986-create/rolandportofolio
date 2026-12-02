@@ -504,4 +504,45 @@ footer {
     padding: 8px 14px;
     font-size: 0.85rem;
 }
+/* Layout Utama Hero */
+.hero-content {
+    display: flex;
+    align-items: center; /* Posisi vertikal di tengah */
+    gap: 40px; /* Jarak antara foto dan teks */
+    flex-wrap: wrap; /* Otomatis turun ke bawah jika layar sempit */
+}
+
+/* Mengatur ukuran area foto */
+.hero-img-container {
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary-color, #2563eb);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Bagian Teks */
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* Penyesuaian khusus untuk layar HP (Mobile) */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column; /* Di HP foto di atas, teks di bawah */
+        text-align: center;     /* Teks rata tengah agar rapi */
+        gap: 20px;
+    }
+
+    .hero-buttons {
+        justify-content: center; /* Tombol di tengah pada layar HP */
+    }
+}
 
