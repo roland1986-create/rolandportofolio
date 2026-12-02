@@ -1,547 +1,201 @@
-/* Variable CSS - Mode Terang */
-:root {
-    --primary-color: #2563eb;
-    --primary-dark: #1d4ed8;
-    --secondary-color: #0f172a;
-    --text-color: #334155;
-    --bg-main: #ffffff;
-    --bg-light: #f8fafc;
-    --card-bg: #ffffff;
-    --border-color: #e2e8f0;
-    --input-border: #cbd5e1;
-    --badge-bg: #dbeafe;
-    --hero-gradient: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
-    --header-bg: rgba(255, 255, 255, 0.95);
-    --footer-bg: #0f172a;
-    --footer-text: #ffffff;
-    --btn-secondary-bg: #0f172a;
-    --btn-secondary-text: #ffffff;
-    --white: #ffffff;
-    --error-color: #ef4444;
-    --success-color: #22c55e;
-    --transition: all 0.3s ease;
-}
-
-/* Variable CSS - Mode Gelap */
-body.dark-mode {
-    --primary-color: #3b82f6;
-    --primary-dark: #2563eb;
-    --secondary-color: #f8fafc;
-    --text-color: #cbd5e1;
-    --bg-main: #0b1120;
-    --bg-light: #111827;
-    --card-bg: #1e293b;
-    --border-color: #334155;
-    --input-border: #475569;
-    --badge-bg: rgba(59, 130, 246, 0.2);
-    --hero-gradient: linear-gradient(135deg, #0f172a 0%, #0b1120 100%);
-    --header-bg: rgba(15, 23, 42, 0.95);
-    --footer-bg: #070b14;
-    --footer-text: #e2e8f0;
-    --btn-secondary-bg: #334155;
-    --btn-secondary-text: #f8fafc;
-}
-
-/* Reset Dasar */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: var(--text-color);
-}
-
-body {
-    line-height: 1.6;
-    background-color: var(--bg-main);
-    color: var(--text-color);
-    transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-}
-
-/* Header & Navigasi */
-header {
-    background-color: var(--header-bg);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    transition: var(--transition);
-}
-
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 0;
-}
-
-.nav-right {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-}
-
-.logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--secondary-color);
-    text-decoration: none;
-}
-
-.logo span {
-    color: var(--primary-color);
-}
-
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 1.5rem;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--text-color);
-    font-weight: 500;
-    transition: var(--transition);
-}
-
-nav a:hover {
-    color: var(--primary-color);
-}
-
-/* Language Switcher */
-.lang-switcher {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-    background-color: var(--bg-light);
-    padding: 0.3rem 0.6rem;
-    border-radius: 6px;
-    border: 1px solid var(--border-color);
-}
-
-.lang-switcher span {
-    color: var(--input-border);
-    font-size: 0.85rem;
-}
-
-.lang-btn {
-    background: none;
-    border: none;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--text-color);
-    cursor: pointer;
-    padding: 0.15rem 0.35rem;
-    border-radius: 4px;
-    transition: var(--transition);
-}
-
-.lang-btn:hover {
-    color: var(--primary-color);
-}
-
-.lang-btn.active {
-    background-color: var(--primary-color);
-    color: var(--white);
-}
-
-/* Tombol Mode Gelap / Terang */
-.theme-toggle {
-    background-color: var(--bg-light);
-    border: 1px solid var(--border-color);
-    color: var(--secondary-color);
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: var(--transition);
-}
-
-.theme-toggle:hover {
-    border-color: var(--primary-color);
-    color: var(--primary-color);
-    transform: translateY(-1px);
-}
-
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--secondary-color);
-}
-
-/* Section Common */
-.section {
-    padding: 4rem 0;
-}
-
-.bg-light {
-    background-color: var(--bg-light);
-}
-
-.section-title {
-    text-align: center;
-    font-size: 2rem;
-    color: var(--secondary-color);
-    margin-bottom: 2.5rem;
-    position: relative;
-}
-
-.section-title::after {
-    content: '';
-    display: block;
-    width: 50px;
-    height: 4px;
-    background-color: var(--primary-color);
-    margin: 0.5rem auto 0;
-    border-radius: 2px;
-}
-
-/* Hero Section */
-.hero-section {
-    padding: 6rem 0 4rem;
-    background: var(--hero-gradient);
-}
-
-.hero-content {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    flex-wrap: wrap;
-}
-
-.hero-img-container {
-    flex-shrink: 0;
-    text-align: center;
-}
-
-.profile-img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid var(--primary-color);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    display: block;
-    margin: 0 auto;
-}
-
-.hero-text {
-    flex: 1;
-    min-width: 280px;
-}
-
-.badge {
-    background-color: var(--badge-bg);
-    color: var(--primary-color);
-    padding: 0.3rem 0.8rem;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: 600;
-}
-
-.hero-text h1 {
-    font-size: 2.5rem;
-    color: var(--secondary-color);
-    margin: 1rem 0;
-}
-
-.hero-text h1 span:last-child {
-    color: var(--primary-color);
-}
-
-.hero-text p {
-    font-size: 1.1rem;
-    margin-bottom: 2rem;
-    max-width: 600px;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-}
-
-/* Tombol */
-.btn {
-    display: inline-block;
-    padding: 0.75rem 1.5rem;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: var(--transition);
-    cursor: pointer;
-    border: none;
-}
-
-.btn-primary {
-    background-color: var(--primary-color);
-    color: var(--white);
-}
-
-.btn-primary:hover {
-    background-color: var(--primary-dark);
-}
-
-.btn-secondary {
-    background-color: var(--btn-secondary-bg);
-    color: var(--btn-secondary-text);
-}
-
-.btn-secondary:hover {
-    opacity: 0.9;
-}
-
-.btn-sm {
-    padding: 8px 14px;
-    font-size: 0.85rem;
-}
-
-.btn-block {
-    width: 100%;
-}
-
-/* Cards & Grid */
-.about-card {
-    background: var(--card-bg);
-    padding: 2rem;
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-}
-
-.skills-grid, .cert-grid, .project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-}
-
-.skill-card {
-    background: var(--card-bg);
-    padding: 1.5rem;
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
-    transition: var(--transition);
-}
-
-.project-card, .cert-card {
-    background: var(--card-bg);
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    transition: var(--transition);
-}
-
-.skill-card h3, .cert-card h3, .project-card h3 {
-    color: var(--secondary-color);
-    margin-bottom: 0.4rem;
-}
-
-.skill-card:hover, .cert-card:hover, .project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.12);
-}
-
-.skill-icon {
-    font-size: 2.5rem;
-    color: var(--primary-color);
-    margin-bottom: 1rem;
-}
-
-/* Gambar Proyek & Sertifikat */
-.project-img, .cert-img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    display: block;
-}
-
-.project-body, .cert-body {
-    padding: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-}
-
-.project-body p, .cert-body p {
-    flex-grow: 1;
-    margin-bottom: 1rem;
-}
-
-/* Label Teknologi */
-.project-tech {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 15px;
-    flex-wrap: wrap;
-}
-
-.tech-tag {
-    background-color: #e0e7ff;
-    color: #3730a3;
-    font-size: 0.75rem;
-    padding: 4px 10px;
-    border-radius: 6px;
-    font-weight: 600;
-}
-
-body.dark-mode .tech-tag {
-    background-color: #312e81;
-    color: #c7d2fe;
-}
-
-.project-links {
-    display: flex;
-    gap: 10px;
-}
-
-.cert-link {
-    color: var(--primary-color);
-    text-decoration: none;
-    font-weight: 600;
-    display: inline-block;
-    margin-top: 0.8rem;
-}
-
-/* Form Kontak */
-.contact-wrapper {
-    max-width: 600px;
-    margin: 0 auto;
-    background: var(--card-bg);
-    padding: 2rem;
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-}
-
-.form-group {
-    margin-bottom: 1.2rem;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 0.4rem;
-    font-weight: 600;
-    color: var(--secondary-color);
-}
-
-.form-group input, .form-group textarea {
-    width: 100%;
-    padding: 0.75rem;
-    background-color: var(--bg-main);
-    color: var(--text-color);
-    border: 1px solid var(--input-border);
-    border-radius: 6px;
-    outline: none;
-    font-family: inherit;
-    transition: var(--transition);
-}
-
-.form-group input:focus, .form-group textarea:focus {
-    border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
-}
-
-.error-message {
-    color: var(--error-color);
-    font-size: 0.85rem;
-    display: block;
-    margin-top: 0.3rem;
-}
-
-.success-message {
-    color: var(--success-color);
-    font-weight: 600;
-    text-align: center;
-    margin-top: 1rem;
-}
-
-/* Footer */
-footer {
-    background-color: var(--footer-bg);
-    color: var(--footer-text);
-    padding: 2rem 0;
-    border-top: 1px solid var(--border-color);
-}
-
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-}
-
-.social-links a {
-    color: var(--footer-text);
-    font-size: 1.2rem;
-    margin-left: 1rem;
-    transition: var(--transition);
-}
-
-.social-links a:hover {
-    color: var(--primary-color);
-}
-
-/* Responsif (Mobile Devices) */
-@media (max-width: 768px) {
-    .menu-toggle {
-        display: block;
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Menu Navigasi Seluler (Hamburger Menu)
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    if (menuToggle && navMenu) {
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
     }
 
-    .nav-right {
-        gap: 0.6rem;
+    // 2. Tombol Mode Gelap / Terang (Theme Toggle)
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    
+    // Cek apakah pengguna sebelumnya sudah memilih mode gelap
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+        document.body.classList.add('dark-mode');
+        themeIcon.classList.replace('fa-moon', 'fa-sun');
     }
 
-    nav {
-        display: none;
-        width: 100%;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        background-color: var(--card-bg);
-        border-bottom: 1px solid var(--border-color);
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            
+            if (isDark) {
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        });
     }
 
-    nav.active {
-        display: block;
+    // 3. Switcher Bahasa (Indonesia & English)
+    const translations = {
+        id: {
+            page_title: "Portofolio Siswa - PPLG X RPL 2",
+            nav_home: "Beranda",
+            nav_about: "Tentang Saya",
+            nav_skills: "Keahlian",
+            nav_certs: "Sertifikat",
+            nav_contact: "Kontak",
+            hero_badge: "PPLG Siswa Kelas X",
+            hero_greeting: "Halo, Saya",
+            hero_desc: "Junior Web Developer & Pengembang Perangkat Lunak yang berfokus pada pengembangan antarmuka web modern, bersih, dan responsif.",
+            hero_btn_contact: "Hubungi Saya",
+            hero_btn_linkedin: "Profil LinkedIn",
+            about_title: "Tentang Saya",
+            about_desc: "Saya adalah siswa Konsentrasi Keahlian Rekayasa Perangkat Lunak (PPLG) di SMK Krian 1 Sidoarjo. Memiliki minat tinggi dalam pemrograman front-end, perancangan antarmuka pengguna (UI/UX), serta eksplorasi teknologi web terbaru.",
+            skills_title: "Keahlian & Teknologi",
+            skill_1_title: "HTML5 Semantik",
+            skill_1_desc: "Struktur halaman web yang rapi dan sesuai standar W3C.",
+            skill_2_title: "CSS3 & Responsif",
+            skill_2_desc: "Layouting menggunakan Flexbox/Grid serta desain ramah seluler.",
+            skill_3_title: "JavaScript Dasar",
+            skill_3_desc: "Manipulasi DOM, validasi form, dan interaktivitas antarmuka.",
+            projects_title: "Proyek Pilihan",
+            certs_title: "Sertifikat & Lisensi Online",
+            cert_issuer: "Penerbit:",
+            cert_date: "Diterbitkan:",
+            cert_link: "Lihat Keabsahan Sertifikat",
+            contact_title: "Hubungi Saya",
+            form_name_label: "Nama Lengkap",
+            form_name_ph: "Masukkan nama Anda",
+            form_email_label: "Alamat Email",
+            form_email_ph: "contoh@domain.com",
+            form_msg_label: "Pesan",
+            form_msg_ph: "Tuliskan pesan Anda...",
+            form_submit: "Kirim Pesan",
+            footer_copy: "© 2026 Portofolio PPLG X - SMK Krian 1 Sidoarjo. Hak Cipta Dilindungi."
+        },
+        en: {
+            page_title: "Student Portfolio - PPLG X RPL 2",
+            nav_home: "Home",
+            nav_about: "About Me",
+            nav_skills: "Skills",
+            nav_certs: "Certificates",
+            nav_contact: "Contact",
+            hero_badge: "PPLG 10th Grade Student",
+            hero_greeting: "Hello, I am",
+            hero_desc: "Junior Web Developer & Software Developer focused on building modern, clean, and responsive web interfaces.",
+            hero_btn_contact: "Contact Me",
+            hero_btn_linkedin: "LinkedIn Profile",
+            about_title: "About Me",
+            about_desc: "I am a Software Engineering (PPLG) student at SMK Krian 1 Sidoarjo. I have a strong interest in front-end programming, UI/UX design, and exploring the latest web technologies.",
+            skills_title: "Skills & Technology",
+            skill_1_title: "Semantic HTML5",
+            skill_1_desc: "Neat web page structure compliant with W3C standards.",
+            skill_2_title: "Responsive CSS3",
+            skill_2_desc: "Layouting using Flexbox/Grid and mobile-friendly design.",
+            skill_3_title: "Basic JavaScript",
+            skill_3_desc: "DOM manipulation, form validation, and interface interactivity.",
+            projects_title: "Featured Projects",
+            certs_title: "Online Certificates & Licenses",
+            cert_issuer: "Issuer:",
+            cert_date: "Issued:",
+            cert_link: "View Certificate Validity",
+            contact_title: "Contact Me",
+            form_name_label: "Full Name",
+            form_name_ph: "Enter your name",
+            form_email_label: "Email Address",
+            form_email_ph: "example@domain.com",
+            form_msg_label: "Message",
+            form_msg_ph: "Write your message...",
+            form_submit: "Send Message",
+            footer_copy: "© 2026 Portfolio PPLG X - SMK Krian 1 Sidoarjo. All Rights Reserved."
+        }
+    };
+
+    const langButtons = document.querySelectorAll('.lang-btn');
+    
+    function switchLanguage(lang) {
+        langButtons.forEach(btn => {
+            if (btn.getAttribute('data-lang') === lang) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        // Terjemahkan teks biasa
+        const elements = document.querySelectorAll('[data-i18n]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (translations[lang] && translations[lang][key]) {
+                el.textContent = translations[lang][key];
+            }
+        });
+
+        // Terjemahkan placeholder pada form
+        const placeholders = document.querySelectorAll('[data-i18n-placeholder]');
+        placeholders.forEach(el => {
+            const key = el.getAttribute('data-i18n-placeholder');
+            if (translations[lang] && translations[lang][key]) {
+                el.setAttribute('placeholder', translations[lang][key]);
+            }
+        });
     }
 
-    nav ul {
-        flex-direction: column;
-        padding: 1rem 5%;
-        gap: 1rem;
-    }
+    langButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const lang = btn.getAttribute('data-lang');
+            switchLanguage(lang);
+        });
+    });
 
-    .hero-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 20px;
-    }
+    // 4. Validasi Form Kontak
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const nama = document.getElementById('nama');
+            const email = document.getElementById('email');
+            const pesan = document.getElementById('pesan');
+            
+            const errorNama = document.getElementById('errorNama');
+            const errorEmail = document.getElementById('errorEmail');
+            const errorPesan = document.getElementById('errorPesan');
+            const formSuccess = document.getElementById('formSuccess');
 
-    .hero-buttons {
-        justify-content: center;
+            let isValid = true;
+
+            // Bersihkan pesan error sebelumnya
+            errorNama.textContent = '';
+            errorEmail.textContent = '';
+            errorPesan.textContent = '';
+            formSuccess.textContent = '';
+
+            if (nama.value.trim() === '') {
+                errorNama.textContent = 'Nama lengkap harus diisi.';
+                isValid = false;
+            }
+
+            if (email.value.trim() === '') {
+                errorEmail.textContent = 'Alamat email harus diisi.';
+                isValid = false;
+            } else if (!email.value.includes('@') || !email.value.includes('.')) {
+                errorEmail.textContent = 'Format email tidak valid.';
+                isValid = false;
+            }
+
+            if (pesan.value.trim() === '') {
+                errorPesan.textContent = 'Pesan tidak boleh kosong.';
+                isValid = false;
+            }
+
+            if (isValid) {
+                formSuccess.textContent = 'Terima kasih! Pesan Anda berhasil dikirim.';
+                contactForm.reset();
+                setTimeout(() => {
+                    formSuccess.textContent = '';
+                }, 5000);
+            }
+        });
     }
-}
+});
